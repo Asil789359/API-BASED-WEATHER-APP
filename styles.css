@@ -1,0 +1,134 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.search {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+#city-input {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px 0 0 4px;
+    width: 200px;
+}
+
+#search-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+#search-btn:hover {
+    background-color: #0056b3;
+}
+
+.error {
+    color: red;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.weather-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.current-weather, .forecast, .alerts {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.current-weather h2, .forecast h2, .alerts h2 {
+    margin-top: 0;
+    color: #555;
+}
+
+#current-data {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.weather-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.weather-item img {
+    width: 50px;
+    height: 50px;
+}
+
+#forecast-data {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.forecast-day {
+    border: 1px solid #eee;
+    padding: 10px;
+    border-radius: 4px;
+    text-align: center;
+    min-width: 120px;
+}
+
+.forecast-day img {
+    width: 40px;
+    height: 40px;
+}
+
+#alerts-data {
+    color: #d9534f;
+}
+
+@media (max-width: 768px) {
+    .container {
+        margin: 10px;
+        padding: 10px;
+    }
+
+    #city-input {
+        width: 150px;
+    }
+
+    #forecast-data {
+        flex-direction: column;
+    }
+
+    .forecast-day {
+        min-width: auto;
+    }
+}
